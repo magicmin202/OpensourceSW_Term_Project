@@ -184,8 +184,8 @@ save_grid(images, "my_digits.png", nrow=3)
 | 이름 | 학번 | GitHub | 역할 | 담당 파일 |
 |---|---|---|---|---|
 | 이승민 (팀장) | 202337623 | [@magicmin202](https://github.com/magicmin202) | 레포 관리, PR 리뷰 및 merge, 프로젝트 설정 / **데이터·학습·생성·시각화** | `README.md`, `LICENSE`, `configs/`, `mnist_diffusion/config.py`, `mnist_diffusion/data.py`, `mnist_diffusion/visualize.py`, `train.py`, `sample.py` |
-| (팀원 A 이름) | (학번) | (@GitHubID) | **노이즈 예측 모델 (U-Net)** | `mnist_diffusion/model.py` |
-| (팀원 B 이름) | (학번) | (@GitHubID) | **확산 과정 · 샘플링 · Classifier-Free Guidance** | `mnist_diffusion/scheduler.py`, `mnist_diffusion/pipeline.py` |
+| 김강호 | 202337615 | (@GitHubID) | **노이즈 예측 모델 (U-Net)** | `mnist_diffusion/model.py` |
+| 조승우 | 202335254 | (@GitHubID) | **확산 과정 · 샘플링 · Classifier-Free Guidance** | `mnist_diffusion/scheduler.py`, `mnist_diffusion/pipeline.py` |
 
 ### 세부 기여 내용
 
