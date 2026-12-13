@@ -184,8 +184,8 @@ save_grid(images, "my_digits.png", nrow=3)
 | 이름 | 학번 | GitHub | 역할 | 담당 파일 |
 |---|---|---|---|---|
 | 이승민 (팀장) | 202337623 | [@magicmin202](https://github.com/magicmin202) | 레포 관리, PR 리뷰 및 merge, 프로젝트 설정 / **데이터·학습·생성·시각화** | `README.md`, `LICENSE`, `configs/`, `mnist_diffusion/config.py`, `mnist_diffusion/data.py`, `mnist_diffusion/visualize.py`, `train.py`, `sample.py` |
-| 김강호 | 202337615 | (@GitHubID) | **노이즈 예측 모델 (U-Net)** | `mnist_diffusion/model.py` |
-| 조승우 | 202335254 | (@GitHubID) | **확산 과정 · 샘플링 · Classifier-Free Guidance** | `mnist_diffusion/scheduler.py`, `mnist_diffusion/pipeline.py` |
+| 김강호 | 202337615 | [@kanghoing](https://github.com/kanghoing) | **노이즈 예측 모델 (U-Net)** | `mnist_diffusion/model.py` |
+| 조승우 | 202335254 | [@pigeonsergeant04](https://github.com/pigeonsergeant04) | **확산 과정 · 샘플링 · Classifier-Free Guidance** | `mnist_diffusion/scheduler.py`, `mnist_diffusion/pipeline.py` |
 
 ### 세부 기여 내용
 
@@ -194,10 +194,10 @@ save_grid(images, "my_digits.png", nrow=3)
   - 프로젝트 공통 설정(README, LICENSE, requirements, 설정 파일, 패키지 구조) 작성
   - MNIST 데이터 로더, 학습 루프, 생성 CLI, 결과 시각화(이미지 격자, GIF) 구현
   - 전체 모듈 통합 및 학습 실행, 데모 결과 정리
-- **팀원 A**
+- **김강호**
   - diffusers `UNet2DModel` 기반 클래스 조건부 U-Net 설계
   - CFG용 "조건 없음" 라벨 임베딩, 모델 저장/불러오기 기능 구현
-- **팀원 B**
+- **조승우**
   - DDPM / DDIM 노이즈 스케줄러 구성, 노이즈 예측 학습 loss 구현
   - Classifier-Free Guidance 학습(라벨 드롭아웃)과 샘플링 파이프라인 구현
 
